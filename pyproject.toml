@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "idoklad"
+version = "0.2.0"
+description = "Python knihovna pro iDoklad API v3 (online fakturace)"
+readme = "README.md"
+license = {text = "MIT"}
+authors = [{name = "Tomas Kaiser"}]
+requires-python = ">=3.8"
+dependencies = []
+keywords = ["idoklad", "api", "faktury", "fakturace", "invoice", "accounting"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Natural Language :: Czech",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Topic :: Office/Business :: Financial :: Accounting",
+]
+
+[project.urls]
+Homepage = "https://github.com/kaiserto/idoklad-python"
+Repository = "https://github.com/kaiserto/idoklad-python"
+Issues = "https://github.com/kaiserto/idoklad-python/issues"
+
+[project.optional-dependencies]
+dev = ["coverage"]
+
+[tool.setuptools.packages.find]
+include = ["idoklad*"]

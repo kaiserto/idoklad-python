@@ -1,0 +1,23 @@
+# přístupové údaje – nikdy necommitovat
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# testy a nástroje
+.coverage
+htmlcov/
+.pytest_cache/
+
+# editory a systém
+.vscode/
+.idea/
+.DS_Store
