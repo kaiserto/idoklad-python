@@ -96,8 +96,10 @@ Ručně psané jsou klienti, `requests/core.py`, `requests/modifiers/`, `models/
 - Verze: `version` v `pyproject.toml` a `SDK_VERSION` v `idoklad/context.py` měnit společně; vydání = anotovaný
   tag `vX.Y.Z`. Helpery (`../idoklad-helpers`) se na knihovnu odkazují přes tag v jejich `pyproject.toml`.
 - Commit, push a tagy jen na výslovnou žádost uživatele. Commit zprávy česky.
-- **Žádné zmínky o AI agentech** (Claude, Codex, Copilot, ChatGPT apod.): v commitech žádné
-  `Co-Authored-By: Claude …` ani „Generated with …“, a nikde jinde – v kódu, komentářích, README, PR, tagech.
+- **Žádné zmínky o AI agentech a asistentech** (jejich názvy, trailery `Co-Authored-By: …`, „Generated with …“)
+  – v commitech, PR, tazích, kódu, komentářích, README ani jinde.
+  Jediná výjimka: soubor `CLAUDE.md` v kořeni, který obsahuje jen `@AGENTS.md` (načtení těchto pravidel);
+  pravidla se píší výhradně sem do `AGENTS.md`.
 - Volání živého iDoklad API šetřit (měsíční limit tarifu, 200 volání/min). Zápisy do skutečné agendy
   (vytvoření/smazání dokladů, kontaktů, plateb) jen se souhlasem uživatele.
 
